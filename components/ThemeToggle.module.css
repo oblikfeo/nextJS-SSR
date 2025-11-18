@@ -1,0 +1,36 @@
+.toggleButton {
+    --scale: 0.8;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    padding: 5px 10px;
+    font-weight: 400;
+    font-size: clamp(12px, calc(1.6vw * var(--scale)), calc(22px * var(--scale)));
+    color: var(--text-color);
+    background: transparent;
+    cursor: pointer;
+    user-select: none;
+    font: inherit;
+    overflow: hidden;
+}
+
+/* Анимация при переключении темы */
+@keyframes themeSwitch {
+    0% {
+        box-shadow: 0 0 0 0 var(--toggle-shadow-color);
+    }
+    50% {
+        box-shadow: 0 0 20px 10px var(--toggle-shadow-color);
+    }
+    100% {
+        box-shadow: 0 0 0 0 var(--toggle-shadow-color);
+    }
+}
+
+.toggleButton.switching {
+    animation: themeSwitch 0.6s ease;
+}
+

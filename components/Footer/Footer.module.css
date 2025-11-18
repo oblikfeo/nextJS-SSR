@@ -1,0 +1,50 @@
+.wrapper {
+    margin-top: 35px;
+    padding: 25px 15px;
+    background-color: var(--footer-bg);
+}
+
+.up {
+    --scale: 1.2;
+    font-weight: 400;
+    color: var(--footer-text);
+    font-size: clamp(50px, calc(6.5vw * var(--scale)), calc(100px * var(--scale)));
+}
+
+.down {
+    --scale: 1.2;
+    text-align: end;
+    font-weight: 400;
+    color: var(--footer-text);
+    font-size: clamp(50px, calc(6.5vw * var(--scale)), calc(100px * var(--scale)));
+}
+
+.svg {
+    margin-left: 35px;
+}
+
+.svg svg {
+    --scale: 1.4;
+    transform: translateY(-50px);
+    width: clamp(125px, calc(16vw * var(--scale)), calc(250px * var(--scale)));
+    height: clamp(140px, calc(18vw * var(--scale)), calc(280px * var(--scale)));
+}
+
+.line {
+    width: 70%;
+    border-top: 1px solid var(--footer-border);
+    margin: 25px auto;
+}
+
+.contact {
+    --scale: 1.6;
+    margin: 30px 0;
+    text-align: center;
+    font-weight: 400;
+    color: var(--footer-text);
+    font-size: clamp(14px, calc(1.8vw * var(--scale)), calc(28px * var(--scale)));
+}
+
+.svg svg path[fill="#FAF8F6"] {
+    fill: var(--footer-svg-color);
+}

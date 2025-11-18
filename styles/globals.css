@@ -1,0 +1,41 @@
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-inter), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* CSS переменные для светлой темы */
+:root {
+  --bg-color: transparent;
+  --text-color: rgba(30, 30, 36, 1);
+  --border-color: rgba(30, 30, 36, 1);
+  --about-svg-color: #3B6EF0;
+  --footer-bg: rgba(59, 110, 240, 1);
+  --footer-text: rgba(250, 248, 246, 1);
+  --footer-border: rgba(255, 255, 255, 1);
+  --footer-svg-color: #FAF8F6;
+  --toggle-shadow-color: rgba(0, 0, 0, 0.7);
+  --toggle-hover-shadow: rgba(0, 0, 0, 0.3);
+  --toggle-shine-color: rgba(0, 0, 0, 0.2);
+}
+
+/* CSS переменные для темной темы */
+[data-theme="dark"] {
+  --bg-color: rgba(0, 0, 0, 1);
+  --text-color: rgba(250, 248, 246, 1);
+  --border-color: rgba(250, 248, 246, 1);
+  --about-svg-color: rgba(226, 0, 84, 1);
+  --footer-bg: rgba(250, 248, 246, 1);
+  --footer-text: rgba(226, 0, 84, 1);
+  --footer-border: rgba(226, 0, 84, 1);
+  --footer-svg-color: rgba(226, 0, 84, 1);
+  --toggle-shadow-color: rgba(255, 255, 255, 0.7);
+  --toggle-hover-shadow: rgba(255, 255, 255, 0.3);
+  --toggle-shine-color: rgba(255, 255, 255, 0.2);
+}
+
