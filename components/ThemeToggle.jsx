@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import styles from './ThemeToggle.module.css';
-import headerStyles from './Header/Header.module.css';
 
 export default function ThemeToggle() {
   const [theme, setTheme] = useState('light');
@@ -27,7 +26,7 @@ export default function ThemeToggle() {
   };
 
   if (!mounted) {
-    return <span className={headerStyles.but}>dark | light</span>;
+    return <span className={styles.toggleButton}>dark | light</span>;
   }
 
   return (

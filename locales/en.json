@@ -1,0 +1,38 @@
+{
+  "header": {
+    "name": "Brown Agency",
+    "backend": "Backend Integration",
+    "frontend": "Frontend Development",
+    "languages": "EN | RU"
+  },
+  "about": {
+    "fullCycle": "full cycle –",
+    "webDevelopment": "web development",
+    "section": "01:About",
+    "domain": "brownagency.com"
+  },
+  "contacts": {
+    "introduction": "[ Introduction ]",
+    "description": "Brown Agency is a full-cycle web development team.\nWe design, build, and launch digital products – from idea to production.\nEverything your brand\nneeds to go online and grow.",
+    "problem": {
+      "title": "Problem",
+      "text": "Businesses often waste time and money working with separate teams for design, frontend, and backend.\nAs a result, projects lose consistency, deadlines stretch, and the final product doesn't match expectations."
+    },
+    "solution": {
+      "title": "Solution",
+      "text": "We bring everything together — design, frontend, and backend – in one team.\nThis means clear communication, faster delivery, and a product where every part works perfectly together.\nFrom idea to launch – one process, one team, one result."
+    },
+    "section": "02:Contacts",
+    "year": "2026"
+  },
+  "footer": {
+    "tagline1": "digital driving force",
+    "tagline2": "for your business",
+    "contact": "[ Contact us ]"
+  },
+  "theme": {
+    "dark": "dark",
+    "light": "light"
+  }
+}
+

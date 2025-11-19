@@ -1,32 +1,34 @@
+import { useTranslations } from 'next-intl'
 import styles from './About.module.css'
 
 export default function About() {
+    const t = useTranslations('about')
+    
     return (
-      <>
-        <div className={styles.wrapper}>
-
-            <div className={styles.main}>
-                <div className={styles.center}>
-                    <div className={styles.up}>
-                        <span className={styles.text}>full cycle –</span>
-                        {svg}
-                    </div>
-                    <div className={styles.down}>
-                        <span className={styles.text}>web development</span>
-                    </div>
-                </div>
+      <section className={styles.wrapper} aria-labelledby="about-heading">
+        <div className={styles.main}>
+          <div className={styles.center}>
+            <h1 id="about-heading" className={styles.visuallyHidden}>
+              {t('fullCycle')} {t('webDevelopment')}
+            </h1>
+            <div className={styles.up}>
+              <span className={styles.text}>{t('fullCycle')}</span>
+              {svg}
             </div>
-
-            <div className={styles.footer}>
-                <div className={styles.line}></div>
-                <div className={styles.slide}>
-                    <span>01:About</span>
-                    <span>brownagency.com</span>
-                </div>
+            <div className={styles.down}>
+              <span className={styles.text}>{t('webDevelopment')}</span>
             </div>
-
+          </div>
         </div>
-      </>
+
+        <div className={styles.footer}>
+          <div className={styles.line}></div>
+          <div className={styles.slide}>
+            <span>{t('section')}</span>
+            <span>{t('domain')}</span>
+          </div>
+        </div>
+      </section>
     )
   }
 

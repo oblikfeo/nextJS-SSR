@@ -1,43 +1,54 @@
+import { useTranslations } from 'next-intl'
 import styles from './Contacts.module.css'
 
 export default function Contacts() {
+    const t = useTranslations('contacts')
+    
     return (
-      <>
-        <div className={styles.wrapper}>
-            <div className={styles.instr}>[ Introduction ]</div>
-            <div className={styles.content}>
-              <div className={styles.left}>
-                Brown Agency is a full-cycle web development team. <br />
-                We design, build, and launch digital products – from idea to production.<br />
-                Everything your brand <br />
-                needs to go online and grow.
+      <section className={styles.wrapper} aria-labelledby="contacts-heading">
+        <h2 id="contacts-heading" className={styles.visuallyHidden}>{t('section')}</h2>
+        <div className={styles.instr}>{t('introduction')}</div>
+        <div className={styles.content}>
+          <div className={styles.left}>
+            {t('description').split('\n').map((line, i) => (
+              <span key={i}>
+                {line}
+                {i < t('description').split('\n').length - 1 && <br />}
+              </span>
+            ))}
+          </div>
+          <div className={styles.right}>
+            <article className={styles.up}>
+              <h3>{t('problem.title')}</h3>
+              <div className={styles.text}>
+                {t('problem.text').split('\n').map((line, i) => (
+                  <span key={i}>
+                    {line}
+                    {i < t('problem.text').split('\n').length - 1 && <br />}
+                  </span>
+                ))}
               </div>
-              <div className={styles.right}>
-                <div className={styles.up}>
-                  <h2>Problem</h2>
-                  <div className={styles.text}>
-                    Businesses often waste time and money working with separate teams for design, frontend, and backend. <br />
-                    As a result, projects lose consistency, deadlines stretch, and the final product doesn’t match expectations.
-                  </div>
-                </div>
-                <div className={styles.down}>
-                  <h2>Solution</h2>
-                  <div className={styles.text}>
-                    We bring everything together — design, frontend, and backend – in one team. <br />
-                    This means clear communication, faster delivery, and a product where every part works perfectly together. <br />
-                    From idea to launch – one process, one team, one result.
-                  </div>
-                </div>
+            </article>
+            <article className={styles.down}>
+              <h3>{t('solution.title')}</h3>
+              <div className={styles.text}>
+                {t('solution.text').split('\n').map((line, i) => (
+                  <span key={i}>
+                    {line}
+                    {i < t('solution.text').split('\n').length - 1 && <br />}
+                  </span>
+                ))}
               </div>
-            </div>
-            <div className={styles.footer}>
-                <div className={styles.line}></div>
-                <div className={styles.slide}>
-                    <span>02:Contacts</span>
-                    <span>2026</span>
-                </div>
-            </div>
+            </article>
+          </div>
         </div>
-      </>
+        <div className={styles.footer}>
+          <div className={styles.line}></div>
+          <div className={styles.slide}>
+            <span>{t('section')}</span>
+            <span>{t('year')}</span>
+          </div>
+        </div>
+      </section>
     )
   }

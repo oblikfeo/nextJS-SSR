@@ -1,32 +1,29 @@
+import { useTranslations } from 'next-intl'
 import styles from './Footer.module.css'
 
 export default function Footer() {
+    const t = useTranslations('footer')
+    
     return (
-      <>
-        <div className={styles.wrapper}>
-
-            <div className={styles.up}>
-                digital driving force
-            </div>
-
-
-            <div className={styles.down}>
-                for your business
-            </div>
-
-
-            <div className={styles.svg}>
-                {svg}
-            </div>
-
-            <div className={styles.line}></div>
-
-            <div className={styles.contact}>
-             [ Contact us ]
-            </div>
-
+      <footer className={styles.wrapper} role="contentinfo">
+        <div className={styles.up}>
+          {t('tagline1')}
         </div>
-      </>
+
+        <div className={styles.down}>
+          {t('tagline2')}
+        </div>
+
+        <div className={styles.svg} aria-hidden="true">
+          {svg}
+        </div>
+
+        <div className={styles.line}></div>
+
+        <div className={styles.contact}>
+          {t('contact')}
+        </div>
+      </footer>
     )
   }
 

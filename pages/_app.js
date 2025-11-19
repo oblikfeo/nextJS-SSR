@@ -1,5 +1,7 @@
 import { Inter } from 'next/font/google'
+import { NextIntlClientProvider } from 'next-intl'
 import '../styles/globals.css'
+import defaultMessages from '../locales/ru.json'
 
 const inter = Inter({ 
   subsets: ['latin', 'cyrillic'],
@@ -7,10 +9,17 @@ const inter = Inter({
 })
 
 export default function App({ Component, pageProps }) {
+  const messages = pageProps.messages || defaultMessages
+  
   return (
-    <div className={`${inter.variable} ${inter.className}`}>
-      <Component {...pageProps} />
-    </div>
+    <NextIntlClientProvider 
+      messages={messages}
+      locale="ru"
+    >
+      <div className={`${inter.variable} ${inter.className}`}>
+        <Component {...pageProps} />
+      </div>
+    </NextIntlClientProvider>
   )
 }
 
